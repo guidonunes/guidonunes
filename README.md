@@ -3,23 +3,16 @@
   "user": "Currently studying MBA in Software Engineering @ USP",
   "interests": [
     "FinTech Businesses",
-    "Code",
+    "AI Workflows",
     "Algorithms"
   ],
   "fuel_source": [
     "Medium Roast Coffee",
     "Organic Yerba Mate"
   ],
-  "ping_me_about": [
-    "Crypto markets",
-    "English Premier League",
-    "Dev struggles"
-  ],
   "tech_stack": {
-    "languages": ["Java", "Kotlin", "C#", "Python"],
-    "frameworks": ["Spring Boot", ".NET 8.0", "Ruby On Rails"],
-    "databases": ["Oracle", "PostgreSQL", "MySQL"],
-    "tools": ["Git", "Docker", "Jupyter Notebook"]
+    "languages": ["Java", "Kotlin", "C#"],
+    "frameworks": ["Spring Boot", ".NET 8.0", "Ruby On Rails"]
   }
 }
 ```
